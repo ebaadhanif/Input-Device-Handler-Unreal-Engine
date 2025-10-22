@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\Module.InputDevicesHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\ADevicesHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\AKeyboardInputHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\AVajroInputHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\HtcVIVEInputHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\InputDevicesHandler.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\InputDevicesHandler\\MouseInputHandler.cpp.obj"
+	]
+}

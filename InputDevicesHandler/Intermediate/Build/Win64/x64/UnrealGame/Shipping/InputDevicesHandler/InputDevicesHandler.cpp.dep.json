@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\unreal projects\\pafmetaverse\\plugins\\inputdeviceshandler\\source\\inputdeviceshandler\\private\\inputdeviceshandler.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\unreal projects\\pafmetaverse\\intermediate\\build\\win64\\x64\\pafmetaverse\\shipping\\engine\\sharedpch.engine.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\unreal projects\\pafmetaverse\\plugins\\inputdeviceshandler\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\inputdeviceshandler\\definitions.inputdeviceshandler.h",
+            "c:\\unreal projects\\pafmetaverse\\plugins\\inputdeviceshandler\\source\\inputdeviceshandler\\public\\inputdeviceshandler.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

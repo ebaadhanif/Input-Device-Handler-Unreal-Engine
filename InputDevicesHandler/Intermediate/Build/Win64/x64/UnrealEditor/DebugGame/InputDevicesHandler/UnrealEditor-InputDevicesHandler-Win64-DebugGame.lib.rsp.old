@@ -1,0 +1,19 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-InputDevicesHandler-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Intermediate/Build/Win64/x64/PAFMetaVerseEditor/DebugGame/UnrealEd/SharedPCH.UnrealEd.Project.NonOptimized.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/Module.InputDevicesHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/ADevicesHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/AKeyboardInputHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/AVajroInputHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/HtcVIVEInputHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/InputDevicesHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/MouseInputHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/XboxInputHandler.cpp.obj"
+"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/Default.rc2.res"
+/OUT:"C:/Unreal Projects/Migrating to 5.6/PAFMetaVerse/Plugins/InputDevicesHandler/Intermediate/Build/Win64/x64/UnrealEditor/DebugGame/InputDevicesHandler/UnrealEditor-InputDevicesHandler-Win64-DebugGame.lib"

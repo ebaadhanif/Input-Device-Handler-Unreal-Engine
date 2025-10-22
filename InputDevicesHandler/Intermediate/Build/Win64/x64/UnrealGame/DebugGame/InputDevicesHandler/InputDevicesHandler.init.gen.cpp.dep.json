@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\tfs 2018\\pafmetaverse_git\\pafmetaverse\\plugins\\inputdeviceshandler\\intermediate\\build\\win64\\unrealgame\\inc\\inputdeviceshandler\\uht\\inputdeviceshandler.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\tfs 2018\\pafmetaverse_git\\pafmetaverse\\intermediate\\build\\win64\\x64\\pafmetaverse\\debuggame\\engine\\sharedpch.engine.project.nonoptimized.valapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\tfs 2018\\pafmetaverse_git\\pafmetaverse\\plugins\\inputdeviceshandler\\intermediate\\build\\win64\\x64\\unrealgame\\debuggame\\inputdeviceshandler\\definitions.inputdeviceshandler.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

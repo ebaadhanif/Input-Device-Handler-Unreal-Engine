@@ -1,0 +1,22 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.InputDevicesHandler.cpp.obj": [
+			"ADevicesHandler.gen.cpp.obj",
+			"AKeyboardInputHandler.gen.cpp.obj",
+			"AVajroInputHandler.gen.cpp.obj",
+			"HtcVIVEInputHandler.gen.cpp.obj",
+			"InputDevicesHandler.init.gen.cpp.obj",
+			"MouseInputHandler.gen.cpp.obj",
+			"XboxInputHandler.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"ADevicesHandler.cpp.obj",
+			"AKeyboardInputHandler.cpp.obj",
+			"AVajroInputHandler.cpp.obj",
+			"HtcVIVEInputHandler.cpp.obj",
+			"InputDevicesHandler.cpp.obj",
+			"MouseInputHandler.cpp.obj",
+			"XboxInputHandler.cpp.obj"
+		]
+	}
+}

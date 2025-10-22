@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-InputDevicesHandler-Win64-DebugGame.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Ebaad\Azure\PAF_Metaverse_Git\PAFMetaVerse\Intermediate\Build\Win64\x64\PAFMetaVerseEditor\DebugGame\UnrealEd\SharedPCH.UnrealEd.Project.NonOptimized.ValApi.Cpp20.h.obj"
+"D:\Ebaad\Azure\PAF_Metaverse_Git\PAFMetaVerse\Plugins\InputDevicesHandler\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\InputDevicesHandler\Module.InputDevicesHandler.cpp.obj"
+"D:\Ebaad\Azure\PAF_Metaverse_Git\PAFMetaVerse\Plugins\InputDevicesHandler\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\InputDevicesHandler\Default.rc2.res"
+/OUT:"D:\Ebaad\Azure\PAF_Metaverse_Git\PAFMetaVerse\Plugins\InputDevicesHandler\Intermediate\Build\Win64\x64\UnrealEditor\DebugGame\InputDevicesHandler\UnrealEditor-InputDevicesHandler-Win64-DebugGame.lib"
